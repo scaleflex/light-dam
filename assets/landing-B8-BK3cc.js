@@ -138,7 +138,7 @@ export function App() {
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
               </div>
               <h3>Rich previews</h3>
-              <p>Image, video, audio, PDF, and optional 3D (<code>&lt;model-viewer&gt;</code>) previews with basic info.</p>
+              <p>Image, video, audio, PDF and 3D previews with basic info.</p>
             </div>
             <div class="feature-card">
               <div class="feature-icon">

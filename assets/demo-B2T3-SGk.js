@@ -1,4 +1,4 @@
-import{b as n,a as i}from"./index-DXF4Q8kE.js";const d={render(){return`
+import{b as n,a as i}from"./index-DAmdD2rZ.js";const d={render(){return`
       <div class="demo-stage">
         ${i()}
         <sfx-light-dam id="demo-dam"></sfx-light-dam>
