@@ -23,7 +23,7 @@ npm install @scaleflex/uploader`)}
 yarn add @scaleflex/light-dam`)}
         <p>Without a build step, load the CDN file, which registers the element. The uploader's file turns uploading on:</p>
         ${e("html",`<script src="https://cdn.scaleflex.com/uploader/1.27.1/sfx-uploader.min.js"><\/script>
-<script src="https://cdn.scaleflex.com/light-dam/0.10.2/light-dam.min.js"><\/script>`)}
+<script src="https://cdn.scaleflex.com/light-dam/0.11.0/light-dam.min.js"><\/script>`)}
 
         <h2>Package exports</h2>
         <table>
